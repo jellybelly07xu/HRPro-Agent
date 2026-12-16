@@ -1,4 +1,4 @@
-# HRPro Agent
+﻿# HRPro Agent
 
 中国出海电商企业海外员工智能管理助手 · 课程期末作品
 
@@ -13,6 +13,9 @@ https://jellybelly07xu.github.io/HRPro-Agent/
 在线演示版覆盖浏览、对话式分析、建议单试算与生成、提交审核、审核、回送、例外审批；员工、KPI、规则、设置的修改为只读。
 
 ## 完整后端（Render 免费 Web Service）
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/jellybelly07xu/HRPro-Agent)
+
 
 本仓库同时包含完整 Node 后端：`server/`、`public/`、`shared/`、`data/db.json`。任意 Node 20+ 环境可运行；`render.yaml` 是 Render Blueprint，可一键创建服务。
 
