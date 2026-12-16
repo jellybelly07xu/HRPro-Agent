@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>HRPro Agent · 在线演示</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><path d='M9 22V10h4v4.5h6V10h4v12h-4v-4.5h-6V22z' fill='%23ffffff'/></svg>" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">HR</div>
+        <div class="brand-text">
+          <strong id="brand-name">HRPro Agent</strong>
+          <span id="brand-company">人力资源管理</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="#/overview" data-route="overview"><span class="ico">▦</span><span data-i18n="nav.overview">整体总览</span></a>
+        <a href="#/rules" data-route="rules"><span class="ico">§</span><span data-i18n="nav.rules">管理规则库</span></a>
+        <a href="#/employees" data-route="employees"><span class="ico">◉</span><span data-i18n="nav.employees">员工信息库</span></a>
+        <a href="#/kpi" data-route="kpi"><span class="ico">◔</span><span data-i18n="nav.kpi">KPI 看板</span></a>
+        <a href="#/decisions" data-route="decisions"><span class="ico">✦</span><span data-i18n="nav.decisions">决策与审核</span><span class="badge" id="nav-pending" hidden>0</span></a>
+        <a href="#/assistant" data-route="assistant"><span class="ico">✎</span><span data-i18n="nav.assistant">对话式分析</span></a>
+        <a href="#/profile" data-route="profile"><span class="ico">☺</span><span data-i18n="nav.profile">用户中心</span></a>
+        <a href="#/settings" data-route="settings"><span class="ico">⚙</span><span data-i18n="nav.settings">设置与审计</span></a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="llm-state" id="llm-state">规则引擎运行中</div>
+        <div class="muted tiny" data-i18n="nav.dataLocal">数据保存在本地 data/db.json</div>
+        <label class="lang-picker" title="Language">
+          <span class="lang-globe" aria-hidden="true">文</span>
+          <select id="lang-select" aria-label="Language">
+            <option value="zh-CN">简体中文</option>
+            <option value="en-US">English</option>
+          </select>
+        </label>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">整体总览</h1>
+          <p class="sub" id="page-sub">输入规则 → 导入员工 → 生成画像与 KPI → 给出建议 → 提交审核</p>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <div id="loading" class="loading" hidden><div class="spinner"></div><span data-i18n="common.loading">处理中…</span></div>
+
+  <script>
+    /* 启动看门狗：如果 6 秒内前端脚本没能跑起来，直接在页面上说明原因，不留白屏 */
+    window.__hrBooted = false;
+    window.__hrBootErrors = [];
+    window.addEventListener('error', (e) => {
+      window.__hrBootErrors.push(e.message || String(e.error || 'script error'));
+    }, true);
+    window.addEventListener('unhandledrejection', (e) => {
+      window.__hrBootErrors.push('Promise: ' + (e.reason && e.reason.message ? e.reason.message : String(e.reason)));
+    });
+    setTimeout(function () {
+      if (window.__hrBooted) return;
+      var view = document.getElementById('view');
+      if (!view) return;
+      var detail = window.__hrBootErrors.join(' | ');
+      view.innerHTML = '<div class="card"><div class="empty">' +
+        '<div style="font-size:15px;font-weight:600;color:#b91c1c">前端脚本没有加载成功</div>' +
+        '<div style="margin-top:8px;font-size:13px;line-height:1.8">' +
+        '1. 按 <b>Ctrl + Shift + R</b> 强制刷新（最常见原因是浏览器缓存了旧脚本）<br>' +
+        '2. 若仍不行，按 <b>F12</b> 打开 Console，把红色报错发给我们<br>' +
+        '3. 确认服务窗口里没有报错，地址是 <b>http://127.0.0.1:4780</b>' +
+        '</div>' +
+        (detail ? '<div class="tiny" style="margin-top:10px;color:#6b7f99;word-break:break-all">' + detail.replace(/[<>]/g, '') + '</div>' : '') +
+        '<div style="margin-top:14px"><button class="btn primary" onclick="location.reload()">重新加载</button></div>' +
+        '</div></div>';
+    }, 6000);
+  </script>
+  <script src="demo-data.js"></script>
+  <script src="mock-api.js"></script>
+  <script type="module" src="app.js"></script>
+<div style="position:fixed;right:14px;bottom:14px;z-index:80;background:#eef5fd;border:1px solid #c7ddfb;color:#1d4ed8;font-size:11.5px;padding:5px 10px;border-radius:99px;box-shadow:0 6px 16px -12px rgba(30,64,175,.5)">在线演示版 · 演示数据</div>
+</body>
+</html>

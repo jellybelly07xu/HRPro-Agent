@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>④ AI 使用说明与个人反思 · HRPro Agent</title>
+<style>
+  :root { --ink:#16324f; --muted:#5b7391; --line:#d9e6f3; --accent:#2563eb; --bg:#f4f8fd; --soft:#eef5fd; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.85 "Segoe UI","Microsoft YaHei",system-ui,sans-serif; }
+  a { color:#1d4ed8; text-decoration:none; } a:hover { text-decoration:underline; }
+  .page { max-width:940px; margin:0 auto; padding:32px 28px 60px; background:#fff; }
+  h1 { font-size:24px; margin:0 0 4px; color:#0d2b4e; }
+  .sub { color:var(--muted); font-size:13px; margin-bottom:14px; }
+  h2 { font-size:17px; margin:26px 0 8px; padding-bottom:5px; border-bottom:2px solid var(--line); color:#0d2b4e; }
+  h3 { font-size:15px; margin:18px 0 6px; }
+  p { margin:7px 0; }
+  table.data { width:100%; border-collapse:collapse; margin:8px 0; font-size:13px; }
+  table.data th, table.data td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  table.data th { background:var(--soft); font-weight:600; }
+  code { background:var(--soft); padding:1px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:12.5px; }
+  .callout { border-left:4px solid var(--accent); background:#f0f6ff; padding:9px 13px; margin:12px 0; font-size:13px; border-radius:0 8px 8px 0; }
+  ol, ul { padding-left:22px; margin:8px 0; }
+  li { margin:3px 0; }
+  .topnav { font-size:12.5px; color:var(--muted); margin-bottom:14px; }
+  .topnav a { margin-right:12px; }
+  @media (max-width:720px){ .page { padding:20px 16px 44px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topnav"><a href="../demo/index.html">① 在线演示原型</a><a href="02-report.html">② 项目报告及证据附件</a><a href="03-demo.html">③ 演示材料</a><a href="04-ai-reflection.html">④ AI 使用说明与个人反思</a></div>
+  <h1>④ AI 使用说明与个人反思</h1>
+  <div class="sub">用了什么工具、AI 做了什么、我核验与纠正了什么、下一轮验证什么</div>
+
+  <h2>1. 工具与分工</h2>
+  <table class="data">
+    <thead><tr><th style="width:190px">工具</th><th>承担的任务</th><th>没有交给它的事</th></tr></thead>
+    <tbody>
+      <tr><td>DeepSeek Harness 编码代理</td><td>阅读与修改代码、补写测试、生成演示数据、撰写文档初稿、排查运行问题</td><td>业务边界与取舍、是否接受某个改动、最终验收</td></tr>
+      <tr><td>无头浏览器 CDP 自检脚本</td><td>真实打开页面、切语言、点按钮、读取渲染文本</td><td>—</td></tr>
+      <tr><td>Node 测试脚本</td><td>接口回归、首次引导、加载遮罩、双语文案一致性；每次改完重跑</td><td>—</td></tr>
+      <tr><td>可选的大模型接口</td><td>开启时在规则结论之上生成五段式分析；失败自动回退纯规则</td><td>推翻规则引擎的硬约束</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. AI 做了哪些工作</h2>
+  <ul>
+    <li>按我逐项提出的要求读写代码：多语言、去掉模拟数据、引导三步、简化总览、对话式分析、政策层收口、评分规则提示、例外审批留痕、浅色蓝色主题与文案精简、访问密钥。</li>
+    <li>编写并运行回归脚本，维护 48、15、12 项断言与中英文案一致性检查；用无头浏览器验证渲染。</li>
+    <li>生成演示数据、17 条通用规则模板、评分规则文案、报告与演示材料初稿。</li>
+    <li>排查问题：加载遮罩不消失、缺出勤被算成 0%、雷达分数被钳在 100、规则分组条件保存丢失、英文界面残留中文、启动缓慢。</li>
+  </ul>
+
+  <h2>3. 我负责的判断与核验</h2>
+  <ol>
+    <li><b>边界：</b>系统只做决策支持，不做录用、解除、降职、调薪、晋升、处分结论；不自动发送、不自动处罚。</li>
+    <li><b>建议形态：</b>不要升职调薪类默认建议，要变成给每个人的反馈、谁需要单独交流；大事必须年终输入指标再给建议。</li>
+    <li><b>材料不全：</b>要求造带缺失的数据，验收系统有没有提示补全。</li>
+    <li><b>界面取舍：</b>总览删掉工作流与趋势列；决策页去掉冗余；对话页减少文字；评分旁保留问号；最后一轮改浅色蓝调，删掉页面副标题与图表旁白。</li>
+    <li><b>多语言：</b>要求检查英文版仍出现中文的问题，并连续两轮验收修复结果。</li>
+    <li><b>最终验收：</b>每轮改动后跑回归并报告通过数；对转圈、空白、术语看不懂提出返工。</li>
+  </ol>
+
+  <h2>4. 一处本人核验并纠正的结果</h2>
+  <p><b>现象：</b>试用时发现，缺 KPI 的员工被标成「建议本周内处理：一对一辅导」，却看不出依据；英文界面下报告、动作、缺口还是中文，而导航与按钮已是英文。</p>
+  <p><b>判断：</b>我最初以为是界面词没翻译全。核验后发现，问题不在界面词：缺出勤被当成 0 天算出 0% 出勤率，既掩盖缺口又误触发考勤风险；英文的问题也不在字典，而是报告、动作、缺口、自检由服务端生成，服务端没跟随语言。确认判断后，我要求按「先补数据与标缺口」和「服务端按语言生成」两条改。</p>
+  <p><b>怎么改：</b>出勤只有真录了天数才算有数据，空值保持空，无出勤进入数据缺口；新增分级缺口与先补数据动作；服务端按请求语言生成报告与自检；动作与缺口同时存中英；内置规则标题、分类、来源、审计摘要、结论词补英文；切换语言后重新拉取政策再渲染。</p>
+  <p><b>验证：</b>e2e 48、overlay 15、i18n 1048；无头浏览器扫描英文页面，最后只剩员工姓名、部门等录入数据。</p>
+
+  <h2>5. 下一轮要验证的问题</h2>
+  <ol>
+    <li>缺口提示会不会被忽略？试点里记录每张建议单的缺口数与 7 天内是否补齐。</li>
+    <li>「可信度高、中、低」业务同事能不能看懂，会不会仍把低可信度当结论用？做 5 到 10 人理解测试。</li>
+    <li>英文下编辑内置规则会写回英文字段，是行为问题还是可接受？需要和真实双语团队确认。</li>
+    <li>单机形态能否满足试点？多人使用时必须补账号、权限与并发写保护。</li>
+  </ol>
+
+  <h2>6. 反思</h2>
+  <ol>
+    <li><b>先定边界，再谈智能。</b>最有价值的不是「建议多漂亮」，而是它拒绝做什么：不做人事决定、不自动发送、不编造数据、缺指标不给年终建议、硬约束不可绕过。</li>
+    <li><b>可解释与留痕比更聪明重要。</b>每条命中存规则版本、条件与实际值，建议单冻结快照，重跑保留旧结论。</li>
+    <li><b>多语言是内容问题，不是按钮问题。</b>第一轮以为翻导航就够，第二轮才发现报告、动作、缺口、自检、规则提示都还是中文；后来让服务端按请求语言生成，并做渲染文本扫描。</li>
+  </ol>
+  <h3>不足与退步</h3>
+  <ul>
+    <li>一段时间加了太多文字和说明，界面一度很拥挤；后来删总览工作流、删重复示例、缩简短句，并清掉页面副标题与图表旁白。</li>
+    <li>没有多级审批链，只有单个审核人加通过时填决策结果的最小闭环。</li>
+    <li>岗位指标仍全局一套五维权重，岗位职责只落在提示词层面。</li>
+    <li>只做了共享访问密钥，没有个人账号与角色权限；数据仍是单个 JSON 文件。</li>
+    <li>对话式分析是结构固定的四段报告，追问需要重新提问。</li>
+  </ul>
+
+  <h2>7. 我如何看待 AI 参与了多少</h2>
+  <p>代码、测试与文档大量由 AI 辅助完成；我的贡献在于定义业务问题与边界、逐项提出改动要求、判断哪里不对、要求补数据缺口与多语言检查、用测试和演示验收。AI 的方案并非全盘接受：我否定了用统一模板代替岗位职责、否决把晋升调薪做成默认建议、要求把判断从界面收回服务端，也多次要求返工界面。<b>取舍、核验与责任在人。</b></p>
+
+  <h2>8. 合规与使用边界</h2>
+  <ul>
+    <li>演示数据为合成数据，不含真实员工信息；不接入真实公司系统。</li>
+    <li>系统输出仅为分析建议，不构成人事决定；大的人事决策须按公司人工流程审批。</li>
+    <li>调用外部大模型时，只有提供的事实与规则结论会发送到所配置的接口；敏感数据请先脱敏或不要开启该功能。</li>
+    <li>本机运行时，LLM 的 API Key 与飞书凭据明文保存在 <code>data/db.json</code>；请勿放在共享或公网环境。</li>
+  </ul>
+</div>
+</body>
+</html>
