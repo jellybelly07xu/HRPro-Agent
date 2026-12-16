@@ -1,0 +1,20 @@
+﻿services:
+  - type: web
+    name: hrpro-agent
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    autoDeploy: true
+    buildCommand: npm install
+    startCommand: node server/index.js
+    healthCheckPath: /api/auth
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"
+      - key: HOST
+        value: 0.0.0.0
+      - key: HR_REQUIRE_KEY
+        value: "1"
+      - key: HR_ACCESS_KEY
+        generateValue: true

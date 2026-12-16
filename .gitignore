@@ -1,0 +1,6 @@
+logs/
+data/access.key
+data/uploads/
+node_modules/
+.verify/
+.env

@@ -1,0 +1,23 @@
+{
+  "name": "hrpro-agent",
+  "version": "0.2.0",
+  "private": true,
+  "description": "HRPro — 人力资源管理 Agent：规则库 / 员工画像 / KPI 看板 / 决策建议 / 审核流转，支持中英双语",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "seed": "node server/seed.js",
+    "reset": "node server/reset.js --yes",
+    "check": "node --check server/index.js && node tools/i18n-check.mjs",
+    "test": "node tools/e2e.mjs",
+    "check:i18n": "node tools/i18n-check.mjs",
+    "check:ui": "node tools/overlay-check.mjs",
+    "check:onboarding": "node tools/onboarding-check.mjs",
+    "shot": "node tools/cdp-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

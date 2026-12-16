@@ -1,0 +1,4381 @@
+{
+  "meta": {
+    "schema": 2,
+    "createdAt": "2026-12-16T07:28:44.242Z",
+    "updatedAt": "2026-12-16T07:28:44.337Z"
+  },
+  "settings": {
+    "company": "深圳跨境出海科技有限公司",
+    "hrOwner": "Chen Hao",
+    "me": {
+      "name": "Linda Zhou",
+      "title": "海外 HRBP",
+      "email": "linda@example.com"
+    },
+    "projects": [
+      {
+        "id": "prj_1",
+        "name": "TikTok 东南亚内容矩阵",
+        "role": "HR 支持",
+        "status": "ongoing",
+        "startDate": "2026-06-01",
+        "endDate": "",
+        "note": "5 国账号运营"
+      },
+      {
+        "id": "prj_2",
+        "name": "海外投手绩效体系改版",
+        "role": "项目负责人",
+        "status": "planning",
+        "startDate": "2026-12-01",
+        "endDate": "",
+        "note": ""
+      }
+    ],
+    "onboarding": {
+      "done": true,
+      "step": 99,
+      "completedAt": "2026-12-16T07:28:44.244Z"
+    },
+    "llm": {
+      "enabled": false,
+      "baseURL": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKey": "",
+      "systemPrompt": ""
+    },
+    "feishu": {
+      "enabled": false,
+      "appId": "",
+      "appSecret": "",
+      "baseURL": "https://open.feishu.cn",
+      "lastSyncAt": null,
+      "lastSyncCount": 0
+    },
+    "kpi": {
+      "dimensions": [
+        {
+          "key": "performance",
+          "label": "业绩产出",
+          "weight": 30
+        },
+        {
+          "key": "ability",
+          "label": "专业能力",
+          "weight": 20
+        },
+        {
+          "key": "collaboration",
+          "label": "协作沟通",
+          "weight": 20
+        },
+        {
+          "key": "attendance",
+          "label": "出勤纪律",
+          "weight": 15
+        },
+        {
+          "key": "growth",
+          "label": "成长潜力",
+          "weight": 15
+        }
+      ],
+      "monthTarget": 100
+    },
+    "decisionTypes": [
+      {
+        "key": "feedback",
+        "label": "反馈沟通",
+        "group": "management",
+        "reviewerRole": "直属主管"
+      },
+      {
+        "key": "oneOnOne",
+        "label": "单独交流",
+        "group": "management",
+        "reviewerRole": "直属主管"
+      },
+      {
+        "key": "coaching",
+        "label": "辅导计划",
+        "group": "management",
+        "reviewerRole": "直属主管 + HRBP"
+      },
+      {
+        "key": "goal",
+        "label": "目标澄清",
+        "group": "management",
+        "reviewerRole": "直属主管"
+      },
+      {
+        "key": "support",
+        "label": "资源与协作支持",
+        "group": "management",
+        "reviewerRole": "部门负责人"
+      },
+      {
+        "key": "retention",
+        "label": "留才沟通",
+        "group": "management",
+        "reviewerRole": "HRBP"
+      },
+      {
+        "key": "custom",
+        "label": "自定义议题",
+        "group": "management",
+        "reviewerRole": "HRBP"
+      },
+      {
+        "key": "promotion",
+        "label": "晋升",
+        "group": "yearEnd",
+        "reviewerRole": "部门负责人 + HRD"
+      },
+      {
+        "key": "salary",
+        "label": "调薪",
+        "group": "yearEnd",
+        "reviewerRole": "HRD + 财务"
+      },
+      {
+        "key": "warning",
+        "label": "纪律处分",
+        "group": "yearEnd",
+        "reviewerRole": "HRBP + 法务"
+      },
+      {
+        "key": "termination",
+        "label": "解除劳动合同",
+        "group": "yearEnd",
+        "reviewerRole": "HRD + 法务"
+      },
+      {
+        "key": "recognize",
+        "label": "评优表彰",
+        "group": "yearEnd",
+        "reviewerRole": "部门负责人"
+      },
+      {
+        "key": "transfer",
+        "label": "调岗/转岗",
+        "group": "yearEnd",
+        "reviewerRole": "部门负责人 + HRBP"
+      }
+    ],
+    "yearEnd": {
+      "enabled": false,
+      "period": "",
+      "budgetPool": "",
+      "calibrated": false,
+      "note": ""
+    }
+  },
+  "rules": [
+    {
+      "id": "rule_d5a214c799ba",
+      "code": "R-402",
+      "title": "处置指引：改进计划必须留痕",
+      "type": "guidance",
+      "scopes": [
+        "pip",
+        "warning"
+      ],
+      "category": "操作指引",
+      "priority": 40,
+      "weight": 0,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.status",
+        "op": "==",
+        "right": "const:active"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "改进计划需员工签字确认，明确目标、周期、辅导人和验收标准，并同步归档到员工档案。"
+      },
+      "rationale": "",
+      "source": "HR SOP",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.310Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.310Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.311Z"
+    },
+    {
+      "id": "rule_1ead8b85e043",
+      "code": "R-401",
+      "title": "处置指引：晋升决策前必须完成的事实核对",
+      "type": "guidance",
+      "scopes": [
+        "promotion",
+        "salary"
+      ],
+      "category": "操作指引",
+      "priority": 40,
+      "weight": 0,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.status",
+        "op": "==",
+        "right": "const:active"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+      },
+      "rationale": "",
+      "source": "HR SOP",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.308Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.308Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.309Z"
+    },
+    {
+      "id": "rule_7f441bf277c8",
+      "code": "R-304",
+      "title": "评优加成：近 3 月持续上行",
+      "type": "score",
+      "scopes": [
+        "recognize"
+      ],
+      "category": "荣誉激励",
+      "priority": 65,
+      "weight": 25,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.trend",
+        "op": "==",
+        "right": "const:up"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "绩效趋势上行，可作为评优的辅助依据。"
+      },
+      "rationale": "",
+      "source": "《季度评优办法》第 2 条",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.306Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.306Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.307Z"
+    },
+    {
+      "id": "rule_1c965253b264",
+      "code": "R-305",
+      "title": "评优：近 3 月均值进入历史峰值区间",
+      "type": "score",
+      "scopes": [
+        "recognize"
+      ],
+      "category": "荣誉激励",
+      "priority": 70,
+      "weight": 30,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.last3Avg",
+        "op": ">=",
+        "right": "const:106"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "近 3 月均值超过 106，处于个人历史高位，推荐进入季度评优候选。"
+      },
+      "rationale": "",
+      "source": "《季度评优办法》第 2 条",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.304Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.304Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.305Z"
+    },
+    {
+      "id": "rule_966735c9d6ce",
+      "code": "R-310",
+      "title": "解除依据：连续低于目标月数不足 3 个月",
+      "type": "constraint",
+      "scopes": [
+        "termination"
+      ],
+      "category": "合规约束",
+      "priority": 95,
+      "weight": 100,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.consecutiveBelow",
+        "op": "<",
+        "right": "const:3"
+      },
+      "action": {
+        "kind": "block",
+        "severity": "high",
+        "advice": "不满足「经培训或调岗仍不能胜任」的举证要求，不能以绩效不达标解除，请选择 PIP 路径。"
+      },
+      "rationale": "",
+      "source": "《劳动合同法》第 40 条 + 内部制度",
+      "owner": "法务",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.302Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.302Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.303Z"
+    },
+    {
+      "id": "rule_17de7c80ec90",
+      "code": "R-302",
+      "title": "合规前置：解除劳动合同必须先有培训或调岗记录",
+      "type": "constraint",
+      "scopes": [
+        "termination"
+      ],
+      "category": "合规约束",
+      "priority": 100,
+      "weight": 100,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "const:true",
+        "op": "==",
+        "right": "const:true"
+      },
+      "action": {
+        "kind": "block",
+        "severity": "high",
+        "advice": "解除前必须完成「培训或调整工作岗位」并能举证仍不能胜任；同时需提前 30 日书面通知或支付代通知金，并留存绩效沟通、改进计划、验收记录。"
+      },
+      "rationale": "",
+      "source": "《劳动合同法》第 40 条第 2 项",
+      "owner": "法务",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.300Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.300Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.301Z"
+    },
+    {
+      "id": "rule_4905e7a99264",
+      "code": "R-301",
+      "title": "离职风险：高离职风险分",
+      "type": "score",
+      "scopes": [
+        "transfer",
+        "recognize"
+      ],
+      "category": "留才",
+      "priority": 70,
+      "weight": 20,
+      "polarity": "against",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.departureRisk",
+        "op": ">=",
+        "right": "const:60"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "存在较高流失风险，调岗/表彰前先完成一次留才面谈并确认诉求。"
+      },
+      "rationale": "",
+      "source": "《关键人才保留办法》第 2 条",
+      "owner": "HRD",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.297Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.297Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.299Z"
+    },
+    {
+      "id": "rule_2307f85f2a16",
+      "code": "R-203",
+      "title": "PIP 阻碍：近期绩效已恢复上行",
+      "type": "score",
+      "scopes": [
+        "pip"
+      ],
+      "category": "绩效改进",
+      "priority": 65,
+      "weight": 20,
+      "polarity": "against",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.trend",
+        "op": "==",
+        "right": "const:up"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "绩效已连续回升，建议先做非正式辅导代替正式 PIP，避免打击士气。"
+      },
+      "rationale": "",
+      "source": "管理者经验规则",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.295Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.295Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.296Z"
+    },
+    {
+      "id": "rule_3a16684818c0",
+      "code": "R-202",
+      "title": "PIP 增强：出勤率低于 90%",
+      "type": "constraint",
+      "scopes": [
+        "pip",
+        "warning"
+      ],
+      "category": "考勤纪律",
+      "priority": 60,
+      "weight": 20,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.attendanceRate",
+        "op": "<",
+        "right": "const:90"
+      },
+      "action": {
+        "kind": "warn",
+        "severity": "low",
+        "advice": "把出勤改善纳入改进计划，并在面谈中书面确认。"
+      },
+      "rationale": "",
+      "source": "《考勤管理制度》第 2 条",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.293Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.293Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.294Z"
+    },
+    {
+      "id": "rule_b4226ca2fc9e",
+      "code": "R-201",
+      "title": "PIP 触发：连续 2 个月低于目标",
+      "type": "score",
+      "scopes": [
+        "pip"
+      ],
+      "category": "绩效改进",
+      "priority": 90,
+      "weight": 40,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.consecutiveBelow",
+        "op": ">=",
+        "right": "const:2"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "启动 30/60/90 天改进计划：明确 3 项可量化目标与每周复盘节奏。"
+      },
+      "rationale": "",
+      "source": "《绩效改进计划管理规定》第 4 条",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.291Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.291Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.292Z"
+    },
+    {
+      "id": "rule_055a4e0ed961",
+      "code": "R-102",
+      "title": "调薪阻碍：当前薪资已高于同级中位线 20%",
+      "type": "score",
+      "scopes": [
+        "salary"
+      ],
+      "category": "薪酬调整",
+      "priority": 75,
+      "weight": 25,
+      "polarity": "against",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.salaryPercentile",
+        "op": ">=",
+        "right": "const:80"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "薪酬已处于同岗位高分位，优先考虑非现金激励（期权/培训/职级）。"
+      },
+      "rationale": "",
+      "source": "《薪酬管理制度》第 6 条",
+      "owner": "财务",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.289Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.289Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.290Z"
+    },
+    {
+      "id": "rule_868804374728",
+      "code": "R-101",
+      "title": "调薪建议：近 3 月绩效高于目标 5 分以上",
+      "type": "score",
+      "scopes": [
+        "salary"
+      ],
+      "category": "薪酬调整",
+      "priority": 85,
+      "weight": 35,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "kpi.last3Avg",
+        "op": ">=",
+        "right": "const:105"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。"
+      },
+      "rationale": "",
+      "source": "《薪酬管理制度》第 5 条",
+      "owner": "HRD",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.285Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.285Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.287Z"
+    },
+    {
+      "id": "rule_90f21beb7d00",
+      "code": "R-005",
+      "title": "风险提示：近 3 月绩效显著下滑",
+      "type": "constraint",
+      "scopes": [
+        "promotion",
+        "salary",
+        "transfer"
+      ],
+      "category": "风险提示",
+      "priority": 70,
+      "weight": 30,
+      "polarity": "for",
+      "when": {
+        "kind": "and",
+        "conditions": [
+          {
+            "kind": "cmp",
+            "left": "kpi.trend",
+            "op": "==",
+            "right": "const:down"
+          },
+          {
+            "kind": "cmp",
+            "left": "kpi.trendDelta",
+            "op": "<=",
+            "right": "const:-8"
+          }
+        ]
+      },
+      "action": {
+        "kind": "warn",
+        "severity": "medium",
+        "advice": "绩效下滑超过 8 分，建议先安排绩效面谈并明确改进目标，暂缓激励类决策。"
+      },
+      "rationale": "",
+      "source": "管理者经验规则",
+      "owner": "HRBP",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.255Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.255Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.283Z"
+    },
+    {
+      "id": "rule_847379e7d60c",
+      "code": "R-004",
+      "title": "硬约束：纪律处分 / 诚信问题未过观察期",
+      "type": "constraint",
+      "scopes": [
+        "promotion",
+        "salary",
+        "recognize",
+        "transfer"
+      ],
+      "category": "红线约束",
+      "priority": 100,
+      "weight": 100,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.disciplineRecord",
+        "op": "==",
+        "right": "const:true"
+      },
+      "action": {
+        "kind": "block",
+        "severity": "high",
+        "advice": "存在未过观察期的处分记录，按制度不得晋升/调薪/评优，需先走处分解除流程。"
+      },
+      "rationale": "",
+      "source": "《员工奖惩条例》第 8 条",
+      "owner": "法务",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.253Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.253Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.253Z"
+    },
+    {
+      "id": "rule_4da5fd9a723a",
+      "code": "R-003",
+      "title": "晋升阻碍：存在绩效改进计划记录",
+      "type": "score",
+      "scopes": [
+        "promotion"
+      ],
+      "category": "绩效资格",
+      "priority": 95,
+      "weight": 40,
+      "polarity": "against",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.activePip",
+        "op": "==",
+        "right": "const:true"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "PIP 未结束前不进入晋升流程，待改进验收通过后重新申报。"
+      },
+      "rationale": "",
+      "source": "《员工晋升管理办法》第 3 条",
+      "owner": "HRD",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.251Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.251Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.252Z"
+    },
+    {
+      "id": "rule_7fb2fc338a61",
+      "code": "R-002",
+      "title": "晋升资格：司龄满 12 个月",
+      "type": "score",
+      "scopes": [
+        "promotion"
+      ],
+      "category": "绩效资格",
+      "priority": 80,
+      "weight": 20,
+      "polarity": "for",
+      "when": {
+        "kind": "cmp",
+        "left": "emp.tenureMonths",
+        "op": ">=",
+        "right": "const:12"
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "司龄满足晋升申报要求。"
+      },
+      "rationale": "",
+      "source": "《员工晋升管理办法》第 3 条",
+      "owner": "HRD",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.248Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.248Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.250Z"
+    },
+    {
+      "id": "rule_3d8af253d0ba",
+      "code": "R-001",
+      "title": "晋升资格：最近 3 个月绩效稳定达标",
+      "type": "score",
+      "scopes": [
+        "promotion"
+      ],
+      "category": "绩效资格",
+      "priority": 90,
+      "weight": 35,
+      "polarity": "for",
+      "when": {
+        "kind": "and",
+        "conditions": [
+          {
+            "kind": "cmp",
+            "left": "kpi.last3Avg",
+            "op": ">=",
+            "right": "const:95"
+          },
+          {
+            "kind": "cmp",
+            "left": "kpi.consecutiveBelow",
+            "op": "==",
+            "right": "const:0"
+          }
+        ]
+      },
+      "action": {
+        "kind": "advice",
+        "advice": "建议进入晋级评审：准备近 3 个月绩效证据与项目复盘材料。"
+      },
+      "rationale": "连续达标是晋升的最低稳定性要求，避免把单月爆发误判为持续能力。",
+      "source": "《员工晋升管理办法》第 3 条",
+      "owner": "HRD",
+      "effectiveFrom": "2026-12-16",
+      "note": "",
+      "status": "active",
+      "legal": true,
+      "version": 0,
+      "createdAt": "2026-12-16T07:28:44.245Z",
+      "createdBy": "system",
+      "updatedAt": "2026-12-16T07:28:44.245Z",
+      "updatedBy": "system",
+      "publishedAt": "2026-12-16T07:28:44.246Z"
+    }
+  ],
+  "ruleVersions": [
+    {
+      "id": "ver_74c0aa26f99c",
+      "ruleId": "rule_d5a214c799ba",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_d5a214c799ba",
+        "code": "R-402",
+        "title": "处置指引：改进计划必须留痕",
+        "type": "guidance",
+        "scopes": [
+          "pip",
+          "warning"
+        ],
+        "category": "操作指引",
+        "priority": 40,
+        "weight": 0,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.status",
+          "op": "==",
+          "right": "const:active"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "改进计划需员工签字确认，明确目标、周期、辅导人和验收标准，并同步归档到员工档案。"
+        },
+        "rationale": "",
+        "source": "HR SOP",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.310Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.310Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.310Z"
+    },
+    {
+      "id": "ver_e5068d68ce91",
+      "ruleId": "rule_1ead8b85e043",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_1ead8b85e043",
+        "code": "R-401",
+        "title": "处置指引：晋升决策前必须完成的事实核对",
+        "type": "guidance",
+        "scopes": [
+          "promotion",
+          "salary"
+        ],
+        "category": "操作指引",
+        "priority": 40,
+        "weight": 0,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.status",
+          "op": "==",
+          "right": "const:active"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+        },
+        "rationale": "",
+        "source": "HR SOP",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.308Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.308Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.308Z"
+    },
+    {
+      "id": "ver_9bad5579aa3b",
+      "ruleId": "rule_7f441bf277c8",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_7f441bf277c8",
+        "code": "R-304",
+        "title": "评优加成：近 3 月持续上行",
+        "type": "score",
+        "scopes": [
+          "recognize"
+        ],
+        "category": "荣誉激励",
+        "priority": 65,
+        "weight": 25,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.trend",
+          "op": "==",
+          "right": "const:up"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "绩效趋势上行，可作为评优的辅助依据。"
+        },
+        "rationale": "",
+        "source": "《季度评优办法》第 2 条",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.306Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.306Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.306Z"
+    },
+    {
+      "id": "ver_2baa3465124c",
+      "ruleId": "rule_1c965253b264",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_1c965253b264",
+        "code": "R-305",
+        "title": "评优：近 3 月均值进入历史峰值区间",
+        "type": "score",
+        "scopes": [
+          "recognize"
+        ],
+        "category": "荣誉激励",
+        "priority": 70,
+        "weight": 30,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.last3Avg",
+          "op": ">=",
+          "right": "const:106"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "近 3 月均值超过 106，处于个人历史高位，推荐进入季度评优候选。"
+        },
+        "rationale": "",
+        "source": "《季度评优办法》第 2 条",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.304Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.304Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.304Z"
+    },
+    {
+      "id": "ver_a7418128c0c3",
+      "ruleId": "rule_966735c9d6ce",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_966735c9d6ce",
+        "code": "R-310",
+        "title": "解除依据：连续低于目标月数不足 3 个月",
+        "type": "constraint",
+        "scopes": [
+          "termination"
+        ],
+        "category": "合规约束",
+        "priority": 95,
+        "weight": 100,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.consecutiveBelow",
+          "op": "<",
+          "right": "const:3"
+        },
+        "action": {
+          "kind": "block",
+          "severity": "high",
+          "advice": "不满足「经培训或调岗仍不能胜任」的举证要求，不能以绩效不达标解除，请选择 PIP 路径。"
+        },
+        "rationale": "",
+        "source": "《劳动合同法》第 40 条 + 内部制度",
+        "owner": "法务",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.302Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.302Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.302Z"
+    },
+    {
+      "id": "ver_482979ab8e15",
+      "ruleId": "rule_17de7c80ec90",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_17de7c80ec90",
+        "code": "R-302",
+        "title": "合规前置：解除劳动合同必须先有培训或调岗记录",
+        "type": "constraint",
+        "scopes": [
+          "termination"
+        ],
+        "category": "合规约束",
+        "priority": 100,
+        "weight": 100,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "const:true",
+          "op": "==",
+          "right": "const:true"
+        },
+        "action": {
+          "kind": "block",
+          "severity": "high",
+          "advice": "解除前必须完成「培训或调整工作岗位」并能举证仍不能胜任；同时需提前 30 日书面通知或支付代通知金，并留存绩效沟通、改进计划、验收记录。"
+        },
+        "rationale": "",
+        "source": "《劳动合同法》第 40 条第 2 项",
+        "owner": "法务",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.300Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.300Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.300Z"
+    },
+    {
+      "id": "ver_5ba05d6acdfd",
+      "ruleId": "rule_4905e7a99264",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_4905e7a99264",
+        "code": "R-301",
+        "title": "离职风险：高离职风险分",
+        "type": "score",
+        "scopes": [
+          "transfer",
+          "recognize"
+        ],
+        "category": "留才",
+        "priority": 70,
+        "weight": 20,
+        "polarity": "against",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.departureRisk",
+          "op": ">=",
+          "right": "const:60"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "存在较高流失风险，调岗/表彰前先完成一次留才面谈并确认诉求。"
+        },
+        "rationale": "",
+        "source": "《关键人才保留办法》第 2 条",
+        "owner": "HRD",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.297Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.297Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.297Z"
+    },
+    {
+      "id": "ver_956d04fc3c4f",
+      "ruleId": "rule_2307f85f2a16",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_2307f85f2a16",
+        "code": "R-203",
+        "title": "PIP 阻碍：近期绩效已恢复上行",
+        "type": "score",
+        "scopes": [
+          "pip"
+        ],
+        "category": "绩效改进",
+        "priority": 65,
+        "weight": 20,
+        "polarity": "against",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.trend",
+          "op": "==",
+          "right": "const:up"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "绩效已连续回升，建议先做非正式辅导代替正式 PIP，避免打击士气。"
+        },
+        "rationale": "",
+        "source": "管理者经验规则",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.295Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.295Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.295Z"
+    },
+    {
+      "id": "ver_8f5bfa0f87c6",
+      "ruleId": "rule_3a16684818c0",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_3a16684818c0",
+        "code": "R-202",
+        "title": "PIP 增强：出勤率低于 90%",
+        "type": "constraint",
+        "scopes": [
+          "pip",
+          "warning"
+        ],
+        "category": "考勤纪律",
+        "priority": 60,
+        "weight": 20,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.attendanceRate",
+          "op": "<",
+          "right": "const:90"
+        },
+        "action": {
+          "kind": "warn",
+          "severity": "low",
+          "advice": "把出勤改善纳入改进计划，并在面谈中书面确认。"
+        },
+        "rationale": "",
+        "source": "《考勤管理制度》第 2 条",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.293Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.293Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.293Z"
+    },
+    {
+      "id": "ver_de28673f49e7",
+      "ruleId": "rule_b4226ca2fc9e",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_b4226ca2fc9e",
+        "code": "R-201",
+        "title": "PIP 触发：连续 2 个月低于目标",
+        "type": "score",
+        "scopes": [
+          "pip"
+        ],
+        "category": "绩效改进",
+        "priority": 90,
+        "weight": 40,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.consecutiveBelow",
+          "op": ">=",
+          "right": "const:2"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "启动 30/60/90 天改进计划：明确 3 项可量化目标与每周复盘节奏。"
+        },
+        "rationale": "",
+        "source": "《绩效改进计划管理规定》第 4 条",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.291Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.291Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.291Z"
+    },
+    {
+      "id": "ver_416a54420f43",
+      "ruleId": "rule_055a4e0ed961",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_055a4e0ed961",
+        "code": "R-102",
+        "title": "调薪阻碍：当前薪资已高于同级中位线 20%",
+        "type": "score",
+        "scopes": [
+          "salary"
+        ],
+        "category": "薪酬调整",
+        "priority": 75,
+        "weight": 25,
+        "polarity": "against",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.salaryPercentile",
+          "op": ">=",
+          "right": "const:80"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "薪酬已处于同岗位高分位，优先考虑非现金激励（期权/培训/职级）。"
+        },
+        "rationale": "",
+        "source": "《薪酬管理制度》第 6 条",
+        "owner": "财务",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.289Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.289Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.289Z"
+    },
+    {
+      "id": "ver_ed2081d0ec1c",
+      "ruleId": "rule_868804374728",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_868804374728",
+        "code": "R-101",
+        "title": "调薪建议：近 3 月绩效高于目标 5 分以上",
+        "type": "score",
+        "scopes": [
+          "salary"
+        ],
+        "category": "薪酬调整",
+        "priority": 85,
+        "weight": 35,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "kpi.last3Avg",
+          "op": ">=",
+          "right": "const:105"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。"
+        },
+        "rationale": "",
+        "source": "《薪酬管理制度》第 5 条",
+        "owner": "HRD",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.285Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.285Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.285Z"
+    },
+    {
+      "id": "ver_48777e58a513",
+      "ruleId": "rule_90f21beb7d00",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_90f21beb7d00",
+        "code": "R-005",
+        "title": "风险提示：近 3 月绩效显著下滑",
+        "type": "constraint",
+        "scopes": [
+          "promotion",
+          "salary",
+          "transfer"
+        ],
+        "category": "风险提示",
+        "priority": 70,
+        "weight": 30,
+        "polarity": "for",
+        "when": {
+          "kind": "and",
+          "conditions": [
+            {
+              "kind": "cmp",
+              "left": "kpi.trend",
+              "op": "==",
+              "right": "const:down"
+            },
+            {
+              "kind": "cmp",
+              "left": "kpi.trendDelta",
+              "op": "<=",
+              "right": "const:-8"
+            }
+          ]
+        },
+        "action": {
+          "kind": "warn",
+          "severity": "medium",
+          "advice": "绩效下滑超过 8 分，建议先安排绩效面谈并明确改进目标，暂缓激励类决策。"
+        },
+        "rationale": "",
+        "source": "管理者经验规则",
+        "owner": "HRBP",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.255Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.255Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.255Z"
+    },
+    {
+      "id": "ver_665aa3637aaf",
+      "ruleId": "rule_847379e7d60c",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_847379e7d60c",
+        "code": "R-004",
+        "title": "硬约束：纪律处分 / 诚信问题未过观察期",
+        "type": "constraint",
+        "scopes": [
+          "promotion",
+          "salary",
+          "recognize",
+          "transfer"
+        ],
+        "category": "红线约束",
+        "priority": 100,
+        "weight": 100,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.disciplineRecord",
+          "op": "==",
+          "right": "const:true"
+        },
+        "action": {
+          "kind": "block",
+          "severity": "high",
+          "advice": "存在未过观察期的处分记录，按制度不得晋升/调薪/评优，需先走处分解除流程。"
+        },
+        "rationale": "",
+        "source": "《员工奖惩条例》第 8 条",
+        "owner": "法务",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.253Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.253Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.253Z"
+    },
+    {
+      "id": "ver_30d4a1e2b57a",
+      "ruleId": "rule_4da5fd9a723a",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_4da5fd9a723a",
+        "code": "R-003",
+        "title": "晋升阻碍：存在绩效改进计划记录",
+        "type": "score",
+        "scopes": [
+          "promotion"
+        ],
+        "category": "绩效资格",
+        "priority": 95,
+        "weight": 40,
+        "polarity": "against",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.activePip",
+          "op": "==",
+          "right": "const:true"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "PIP 未结束前不进入晋升流程，待改进验收通过后重新申报。"
+        },
+        "rationale": "",
+        "source": "《员工晋升管理办法》第 3 条",
+        "owner": "HRD",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.251Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.251Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.251Z"
+    },
+    {
+      "id": "ver_432a36e62902",
+      "ruleId": "rule_7fb2fc338a61",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_7fb2fc338a61",
+        "code": "R-002",
+        "title": "晋升资格：司龄满 12 个月",
+        "type": "score",
+        "scopes": [
+          "promotion"
+        ],
+        "category": "绩效资格",
+        "priority": 80,
+        "weight": 20,
+        "polarity": "for",
+        "when": {
+          "kind": "cmp",
+          "left": "emp.tenureMonths",
+          "op": ">=",
+          "right": "const:12"
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "司龄满足晋升申报要求。"
+        },
+        "rationale": "",
+        "source": "《员工晋升管理办法》第 3 条",
+        "owner": "HRD",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.248Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.248Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.248Z"
+    },
+    {
+      "id": "ver_925e31fe42a8",
+      "ruleId": "rule_3d8af253d0ba",
+      "version": 0,
+      "action": "create",
+      "status": "draft",
+      "snapshot": {
+        "id": "rule_3d8af253d0ba",
+        "code": "R-001",
+        "title": "晋升资格：最近 3 个月绩效稳定达标",
+        "type": "score",
+        "scopes": [
+          "promotion"
+        ],
+        "category": "绩效资格",
+        "priority": 90,
+        "weight": 35,
+        "polarity": "for",
+        "when": {
+          "kind": "and",
+          "conditions": [
+            {
+              "kind": "cmp",
+              "left": "kpi.last3Avg",
+              "op": ">=",
+              "right": "const:95"
+            },
+            {
+              "kind": "cmp",
+              "left": "kpi.consecutiveBelow",
+              "op": "==",
+              "right": "const:0"
+            }
+          ]
+        },
+        "action": {
+          "kind": "advice",
+          "advice": "建议进入晋级评审：准备近 3 个月绩效证据与项目复盘材料。"
+        },
+        "rationale": "连续达标是晋升的最低稳定性要求，避免把单月爆发误判为持续能力。",
+        "source": "《员工晋升管理办法》第 3 条",
+        "owner": "HRD",
+        "effectiveFrom": "2026-12-16",
+        "note": "",
+        "status": "draft",
+        "legal": false,
+        "version": 0,
+        "createdAt": "2026-12-16T07:28:44.245Z",
+        "createdBy": "system",
+        "updatedAt": "2026-12-16T07:28:44.245Z",
+        "updatedBy": "system"
+      },
+      "changes": [],
+      "actor": "system",
+      "reason": "演示数据装载",
+      "at": "2026-12-16T07:28:44.246Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp_demo_1",
+      "employeeNo": "E2001",
+      "name": "Wong Mei Ling",
+      "department": "海外内容运营",
+      "role": "TikTok 内容运营",
+      "level": "P6",
+      "hireDate": "2023-03-06",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2001@example.com",
+      "phone": "",
+      "manager": "Chen Hao（内容负责人）",
+      "currentSalary": 26000,
+      "salaryPercentile": 62,
+      "basePerformance": null,
+      "activePip": false,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "马来西亚办公，负责 TikTok 官方账号与达人合作",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "emp_demo_2",
+      "employeeNo": "E2002",
+      "name": "Rizky Pratama",
+      "department": "海外投放",
+      "role": "Meta 广告投手",
+      "level": "P5",
+      "hireDate": "2025-08-18",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2002@example.com",
+      "phone": "",
+      "manager": "",
+      "currentSalary": 21000,
+      "salaryPercentile": null,
+      "basePerformance": null,
+      "activePip": false,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "印尼办公，新入职投手",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "emp_demo_3",
+      "employeeNo": "E2003",
+      "name": "Nguyen Thi Lan",
+      "department": "海外客服",
+      "role": "海外客服专员",
+      "level": "",
+      "hireDate": "",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2003@example.com",
+      "phone": "",
+      "manager": "Tran Minh（客服主管）",
+      "currentSalary": null,
+      "salaryPercentile": null,
+      "basePerformance": null,
+      "activePip": true,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "越南办公，入职日期与薪酬未录入",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "emp_demo_4",
+      "employeeNo": "E2004",
+      "name": "Somchai Wong",
+      "department": "东南亚店铺运营",
+      "role": "Shopee 店铺运营",
+      "level": "P5",
+      "hireDate": "2024-01-15",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2004@example.com",
+      "phone": "",
+      "manager": "Li Wei（运营负责人）",
+      "currentSalary": 23000,
+      "salaryPercentile": 48,
+      "basePerformance": null,
+      "activePip": false,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "泰国办公，KPI 有分数但没录出勤",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "emp_demo_5",
+      "employeeNo": "E2005",
+      "name": "Maria Santos",
+      "department": "欧美内容运营",
+      "role": "Instagram / YouTube 内容运营",
+      "level": "P6",
+      "hireDate": "2022-11-02",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2005@example.com",
+      "phone": "",
+      "manager": "Chen Hao（内容负责人）",
+      "currentSalary": 28000,
+      "salaryPercentile": 71,
+      "basePerformance": null,
+      "activePip": false,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "菲律宾办公，绩效数据停留在 2026-03",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "emp_demo_6",
+      "employeeNo": "E2006",
+      "name": "Ahmad Faiz",
+      "department": "海外投放",
+      "role": "TikTok 广告投手",
+      "level": "P6",
+      "hireDate": "2023-07-10",
+      "status": "active",
+      "employmentType": "全职",
+      "email": "e2006@example.com",
+      "phone": "",
+      "manager": "Wang Lei（投放负责人）",
+      "currentSalary": null,
+      "salaryPercentile": null,
+      "basePerformance": null,
+      "activePip": false,
+      "disciplineRecord": false,
+      "tags": [
+        "海外"
+      ],
+      "note": "马来西亚办公，薪酬未录入，正在谈调薪",
+      "createdAt": "2026-12-16T07:28:44.244Z",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    }
+  ],
+  "kpi": [
+    {
+      "id": "kpi_demo_1_0",
+      "employeeId": "emp_demo_1",
+      "month": "2026-06",
+      "score": 96,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_1_1",
+      "employeeId": "emp_demo_1",
+      "month": "2026-07",
+      "score": 101,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_1_2",
+      "employeeId": "emp_demo_1",
+      "month": "2026-08",
+      "score": 105,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_1_3",
+      "employeeId": "emp_demo_1",
+      "month": "2026-09",
+      "score": 108,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_1_4",
+      "employeeId": "emp_demo_1",
+      "month": "2026-10",
+      "score": 112,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_1_5",
+      "employeeId": "emp_demo_1",
+      "month": "2026-11",
+      "score": 115,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_2_0",
+      "employeeId": "emp_demo_2",
+      "month": "2026-06",
+      "score": 92,
+      "target": 100,
+      "rating": "B",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_2_1",
+      "employeeId": "emp_demo_2",
+      "month": "2026-07",
+      "score": 95,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_0",
+      "employeeId": "emp_demo_4",
+      "month": "2026-06",
+      "score": 88,
+      "target": 100,
+      "rating": "B",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_1",
+      "employeeId": "emp_demo_4",
+      "month": "2026-07",
+      "score": 91,
+      "target": 100,
+      "rating": "B",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_2",
+      "employeeId": "emp_demo_4",
+      "month": "2026-08",
+      "score": 93,
+      "target": 100,
+      "rating": "B",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_3",
+      "employeeId": "emp_demo_4",
+      "month": "2026-09",
+      "score": 95,
+      "target": 100,
+      "rating": "B+",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_4",
+      "employeeId": "emp_demo_4",
+      "month": "2026-10",
+      "score": 97,
+      "target": 100,
+      "rating": "B+",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_4_5",
+      "employeeId": "emp_demo_4",
+      "month": "2026-11",
+      "score": 99,
+      "target": 100,
+      "rating": "B+",
+      "attendance": null,
+      "workdays": null,
+      "late": null,
+      "absence": null,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_5_0",
+      "employeeId": "emp_demo_5",
+      "month": "2025-12",
+      "score": 99,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_5_1",
+      "employeeId": "emp_demo_5",
+      "month": "2026-01",
+      "score": 101,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_5_2",
+      "employeeId": "emp_demo_5",
+      "month": "2026-02",
+      "score": 100,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_5_3",
+      "employeeId": "emp_demo_5",
+      "month": "2026-03",
+      "score": 102,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_0",
+      "employeeId": "emp_demo_6",
+      "month": "2026-06",
+      "score": 96,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_1",
+      "employeeId": "emp_demo_6",
+      "month": "2026-07",
+      "score": 101,
+      "target": 100,
+      "rating": "B+",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_2",
+      "employeeId": "emp_demo_6",
+      "month": "2026-08",
+      "score": 105,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_3",
+      "employeeId": "emp_demo_6",
+      "month": "2026-09",
+      "score": 108,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_4",
+      "employeeId": "emp_demo_6",
+      "month": "2026-10",
+      "score": 112,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    },
+    {
+      "id": "kpi_demo_6_5",
+      "employeeId": "emp_demo_6",
+      "month": "2026-11",
+      "score": 115,
+      "target": 100,
+      "rating": "A",
+      "attendance": 21,
+      "workdays": 22,
+      "late": null,
+      "absence": 1,
+      "overtime": null,
+      "projects": null,
+      "dims": null,
+      "note": "",
+      "updatedAt": "2026-12-16T07:28:44.244Z"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "dec_b88990031872",
+      "code": "DEC-2026-0006",
+      "employeeId": "emp_demo_6",
+      "employeeName": "Ahmad Faiz",
+      "employeeNo": "E2006",
+      "department": "海外投放",
+      "role": "TikTok 广告投手",
+      "decisionType": "salary",
+      "decisionTypeLabel": "调薪",
+      "topic": "Ahmad Faiz · 调薪",
+      "proposal": "Ahmad Faiz｜年度调薪评估",
+      "extraText": "",
+      "yearEnd": {
+        "period": "2026 年度",
+        "annualScore": 102,
+        "calibration": "B+",
+        "rank": "8/24",
+        "budgetNote": "部门预算池 3%",
+        "calibrated": false
+      },
+      "status": "draft",
+      "engine": {
+        "decisionType": "salary",
+        "isManagement": false,
+        "managementActions": [
+          {
+            "code": "recognize",
+            "title": "正向反馈：及时认可",
+            "reason": "近 3 月均分 111.7 且趋势上行。",
+            "action": "在团队例会公开肯定具体贡献，并做一次发展对话：询问下一个想挑战的方向。",
+            "priority": 3,
+            "owner": "直属主管",
+            "timing": "本月内",
+            "titleEn": "Positive feedback: recognise promptly",
+            "reasonEn": "3-month average 111.7 with an upward trend.",
+            "actionEn": "Acknowledge the specific contribution in a team meeting, then have a development talk: ask what they want to challenge next.",
+            "ownerEn": "Direct manager",
+            "timingEn": "This month"
+          }
+        ],
+        "yearEnd": {
+          "period": "2026 年度",
+          "annualScore": 102,
+          "calibration": "B+",
+          "rank": "8/24",
+          "budgetNote": "部门预算池 3%",
+          "calibrated": false
+        },
+        "verdict": "建议通过",
+        "verdictKey": "pass",
+        "dataGaps": [
+          {
+            "code": "salary.missing",
+            "field": "emp.currentSalary",
+            "severity": "high",
+            "message": "缺少当前薪酬：调薪幅度与分位无法评估。",
+            "howToFix": "在员工档案补月薪与薪酬分位",
+            "messageEn": "Current salary is missing — a pay change cannot be sized or benchmarked.",
+            "howToFixEn": "Add the monthly salary and pay percentile."
+          }
+        ],
+        "level": "medium",
+        "confidence": 79,
+        "confidenceBand": "high",
+        "coverageBand": "medium",
+        "hardBlock": false,
+        "coverage": 58,
+        "supportScore": 35,
+        "opposeScore": 0,
+        "net": 35,
+        "counts": {
+          "support": 1,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 1,
+          "block": 0
+        },
+        "hits": [
+          {
+            "ruleId": "rule_868804374728",
+            "ruleCode": "R-101",
+            "title": "调薪建议：近 3 月绩效高于目标 5 分以上",
+            "category": "薪酬调整",
+            "type": "score",
+            "typeLabel": "评分规则",
+            "polarity": "for",
+            "call": "for",
+            "weight": 35,
+            "rawWeight": 35,
+            "priority": 85,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "近3月 KPI 均值 大于等于 105（当前 111.7）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "kpi.last3Avg",
+              "op": ">=",
+              "opLabel": "大于等于",
+              "actual": 111.7,
+              "expected": 105,
+              "value": true
+            },
+            "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。",
+            "action": {
+              "kind": "advice",
+              "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。"
+            },
+            "severity": "normal"
+          },
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "support": [
+          {
+            "ruleId": "rule_868804374728",
+            "ruleCode": "R-101",
+            "title": "调薪建议：近 3 月绩效高于目标 5 分以上",
+            "category": "薪酬调整",
+            "type": "score",
+            "typeLabel": "评分规则",
+            "polarity": "for",
+            "call": "for",
+            "weight": 35,
+            "rawWeight": 35,
+            "priority": 85,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "近3月 KPI 均值 大于等于 105（当前 111.7）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "kpi.last3Avg",
+              "op": ">=",
+              "opLabel": "大于等于",
+              "actual": 111.7,
+              "expected": 105,
+              "value": true
+            },
+            "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。",
+            "action": {
+              "kind": "advice",
+              "advice": "符合年度调薪的绩效门槛，建议在预算区间内按档位上调。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "actionPlan": [
+          "保留「调薪建议：近 3 月绩效高于目标 5 分以上」作为支持依据（权重 35）：近3月 KPI 均值 大于等于 105（当前 111.7）",
+          "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+        ],
+        "plan": [
+          {
+            "kind": "support",
+            "ruleCode": "R-101",
+            "title": "调薪建议：近 3 月绩效高于目标 5 分以上",
+            "weight": 35,
+            "explanation": "近3月 KPI 均值 大于等于 105（当前 111.7）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "kpi.last3Avg",
+              "op": ">=",
+              "opLabel": "大于等于",
+              "actual": 111.7,
+              "expected": 105,
+              "value": true
+            }
+          },
+          {
+            "kind": "guide",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+          }
+        ],
+        "risks": [],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 106.2,
+          "last3Avg": 111.7,
+          "trend": "up",
+          "trendDelta": 11,
+          "attendanceRate": 95.5,
+          "consecutiveBelow": 0,
+          "tenureMonths": 41,
+          "departureRisk": 0,
+          "weightedScore": 104.6
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_6",
+        "months": [
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "series": [
+          {
+            "month": "2026-06",
+            "score": 96,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-07",
+            "score": 101,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-08",
+            "score": 105,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-09",
+            "score": 108,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-10",
+            "score": 112,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-11",
+            "score": 115,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          }
+        ],
+        "latest": 115,
+        "avg": 106.2,
+        "last3Avg": 111.7,
+        "best3Avg": 111.7,
+        "stability": 6.4,
+        "belowCount": 1,
+        "consecutiveBelow": 0,
+        "target": 100,
+        "attendanceRate": 95.5,
+        "lateTotal": 0,
+        "absenceTotal": 6,
+        "trend": "up",
+        "trendDelta": 11,
+        "tenureMonths": 41,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 106.2
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 106.2
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 106.2
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 95.5
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 106.2
+          }
+        ],
+        "weightedScore": 104.6,
+        "departureRisk": 0,
+        "riskParts": [
+          {
+            "label": "缺勤 6 天",
+            "points": 10
+          },
+          {
+            "label": "近期上行",
+            "points": -10
+          }
+        ],
+        "tags": [
+          {
+            "tone": "good",
+            "label": "绩效标杆"
+          },
+          {
+            "tone": "good",
+            "label": "上升势头"
+          },
+          {
+            "tone": "info",
+            "label": "晋升候选"
+          }
+        ],
+        "promotionStreak": 5,
+        "dataPoints": 6
+      },
+      "ruleVersions": [
+        {
+          "ruleId": "rule_847379e7d60c",
+          "version": 0,
+          "title": "硬约束：纪律处分 / 诚信问题未过观察期"
+        },
+        {
+          "ruleId": "rule_868804374728",
+          "version": 0,
+          "title": "调薪建议：近 3 月绩效高于目标 5 分以上"
+        },
+        {
+          "ruleId": "rule_055a4e0ed961",
+          "version": 0,
+          "title": "调薪阻碍：当前薪资已高于同级中位线 20%"
+        },
+        {
+          "ruleId": "rule_90f21beb7d00",
+          "version": 0,
+          "title": "风险提示：近 3 月绩效显著下滑"
+        },
+        {
+          "ruleId": "rule_1ead8b85e043",
+          "version": 0,
+          "title": "处置指引：晋升决策前必须完成的事实核对"
+        }
+      ],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.337Z",
+      "updatedAt": "2026-12-16T07:28:44.337Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.337Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    },
+    {
+      "id": "dec_9768b7a60ce3",
+      "code": "DEC-2026-0005",
+      "employeeId": "emp_demo_5",
+      "employeeName": "Maria Santos",
+      "employeeNo": "E2005",
+      "department": "欧美内容运营",
+      "role": "Instagram / YouTube 内容运营",
+      "decisionType": "salary",
+      "decisionTypeLabel": "调薪",
+      "topic": "Maria Santos · 调薪",
+      "proposal": "Maria Santos｜年度调薪评估",
+      "extraText": "",
+      "yearEnd": {
+        "period": "2026 年度",
+        "annualScore": 102,
+        "calibration": "B+",
+        "rank": "8/24",
+        "budgetNote": "部门预算池 3%",
+        "calibrated": false
+      },
+      "status": "draft",
+      "engine": {
+        "decisionType": "salary",
+        "isManagement": false,
+        "managementActions": [
+          {
+            "code": "data.stale",
+            "title": "绩效数据已过期，先更新再判断",
+            "reason": "最近一次绩效数据停留在 2026-03，已 9 个月未更新。",
+            "action": "先补齐最近 2 个月绩效，再基于最新数据安排沟通；当前结论只代表当时状态。",
+            "priority": 1,
+            "owner": "HRBP",
+            "timing": "本周内",
+            "titleEn": "Performance data is stale — refresh before deciding",
+            "reasonEn": "The latest KPI record is 2026-03, not updated for months.",
+            "actionEn": "Add the last 2 months of performance, then schedule the conversation based on current data; the current conclusion only reflects the old period.",
+            "ownerEn": "HRBP",
+            "timingEn": "This week"
+          }
+        ],
+        "yearEnd": {
+          "period": "2026 年度",
+          "annualScore": 102,
+          "calibration": "B+",
+          "rank": "8/24",
+          "budgetNote": "部门预算池 3%",
+          "calibrated": false
+        },
+        "verdict": "需补充信息再议",
+        "verdictKey": "discuss",
+        "dataGaps": [
+          {
+            "code": "kpi.stale",
+            "field": "kpi",
+            "severity": "medium",
+            "message": "最近一次绩效数据为 2026-03，已 9 个月未更新，结论可能过时。",
+            "howToFix": "补齐最近月份的 KPI 后重新评估",
+            "messageEn": "The latest performance data is 2026-03, 9 months old — the conclusion may be outdated.",
+            "howToFixEn": "Add the recent months of KPI and re-evaluate."
+          }
+        ],
+        "level": "low",
+        "confidence": 50,
+        "confidenceBand": "medium",
+        "coverageBand": "low",
+        "hardBlock": false,
+        "coverage": 0,
+        "supportScore": 0,
+        "opposeScore": 0,
+        "net": 0,
+        "counts": {
+          "support": 0,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 1,
+          "block": 0
+        },
+        "hits": [
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "support": [],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "actionPlan": [
+          "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+        ],
+        "plan": [
+          {
+            "kind": "guide",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+          }
+        ],
+        "risks": [],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 100.5,
+          "last3Avg": 101,
+          "trend": "flat",
+          "trendDelta": 1,
+          "attendanceRate": 95.5,
+          "consecutiveBelow": 0,
+          "tenureMonths": 49,
+          "departureRisk": 10,
+          "weightedScore": 99.8
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_5",
+        "months": [
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03"
+        ],
+        "series": [
+          {
+            "month": "2025-12",
+            "score": 99,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-01",
+            "score": 101,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-02",
+            "score": 100,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-03",
+            "score": 102,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          }
+        ],
+        "latest": 102,
+        "avg": 100.5,
+        "last3Avg": 101,
+        "best3Avg": 101,
+        "stability": 1.1,
+        "belowCount": 1,
+        "consecutiveBelow": 0,
+        "target": 100,
+        "attendanceRate": 95.5,
+        "lateTotal": 0,
+        "absenceTotal": 4,
+        "trend": "flat",
+        "trendDelta": 1,
+        "tenureMonths": 49,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 100.5
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 100.5
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 100.5
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 95.5
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 100.5
+          }
+        ],
+        "weightedScore": 99.8,
+        "departureRisk": 10,
+        "riskParts": [
+          {
+            "label": "缺勤 4 天",
+            "points": 10
+          }
+        ],
+        "tags": [
+          {
+            "tone": "ok",
+            "label": "达标稳定"
+          }
+        ],
+        "promotionStreak": 3,
+        "dataPoints": 4
+      },
+      "ruleVersions": [
+        {
+          "ruleId": "rule_847379e7d60c",
+          "version": 0,
+          "title": "硬约束：纪律处分 / 诚信问题未过观察期"
+        },
+        {
+          "ruleId": "rule_868804374728",
+          "version": 0,
+          "title": "调薪建议：近 3 月绩效高于目标 5 分以上"
+        },
+        {
+          "ruleId": "rule_055a4e0ed961",
+          "version": 0,
+          "title": "调薪阻碍：当前薪资已高于同级中位线 20%"
+        },
+        {
+          "ruleId": "rule_90f21beb7d00",
+          "version": 0,
+          "title": "风险提示：近 3 月绩效显著下滑"
+        },
+        {
+          "ruleId": "rule_1ead8b85e043",
+          "version": 0,
+          "title": "处置指引：晋升决策前必须完成的事实核对"
+        }
+      ],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.335Z",
+      "updatedAt": "2026-12-16T07:28:44.335Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.335Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    },
+    {
+      "id": "dec_3c29c534cdc0",
+      "code": "DEC-2026-0004",
+      "employeeId": "emp_demo_4",
+      "employeeName": "Somchai Wong",
+      "employeeNo": "E2004",
+      "department": "东南亚店铺运营",
+      "role": "Shopee 店铺运营",
+      "decisionType": "salary",
+      "decisionTypeLabel": "调薪",
+      "topic": "Somchai Wong · 调薪",
+      "proposal": "Somchai Wong｜年度调薪评估",
+      "extraText": "",
+      "yearEnd": {
+        "period": "2026 年度",
+        "annualScore": 102,
+        "calibration": "B+",
+        "rank": "8/24",
+        "budgetNote": "部门预算池 3%",
+        "calibrated": false
+      },
+      "status": "draft",
+      "engine": {
+        "decisionType": "salary",
+        "isManagement": false,
+        "managementActions": [
+          {
+            "code": "perf.streak",
+            "title": "绩效连续不达标：启动一对一辅导",
+            "reason": "已连续 6 个月低于目标（近3月均分 97）。",
+            "action": "与员工做一次 45 分钟绩效面谈：确认卡点（能力/资源/目标），共同写下 2–3 个可量化改进目标与检查节点。",
+            "priority": 1,
+            "owner": "直属主管 + HRBP",
+            "timing": "本周内",
+            "titleEn": "Below target for consecutive months: start 1:1 coaching",
+            "reasonEn": "Below target for 6 months in a row (3-month average 97).",
+            "actionEn": "Hold a 45-minute performance talk: identify blockers (ability/resources/goals), agree on 2–3 measurable targets and checkpoints.",
+            "ownerEn": "Direct manager + HRBP",
+            "timingEn": "This week"
+          }
+        ],
+        "yearEnd": {
+          "period": "2026 年度",
+          "annualScore": 102,
+          "calibration": "B+",
+          "rank": "8/24",
+          "budgetNote": "部门预算池 3%",
+          "calibrated": false
+        },
+        "verdict": "需补充信息再议",
+        "verdictKey": "discuss",
+        "dataGaps": [
+          {
+            "code": "attendance.missing",
+            "field": "kpi.attendanceRate",
+            "severity": "medium",
+            "message": "缺少出勤数据：考勤类规则无法判断，出勤率按默认值处理。",
+            "howToFix": "在 KPI 明细中补「应出勤 / 实际出勤 / 迟到 / 缺勤」",
+            "messageEn": "No attendance data — attendance rules cannot be evaluated; attendance defaults to 100%.",
+            "howToFixEn": "Fill workdays / attended days / late / absence in the KPI records."
+          }
+        ],
+        "level": "low",
+        "confidence": 50,
+        "confidenceBand": "medium",
+        "coverageBand": "low",
+        "hardBlock": false,
+        "coverage": 0,
+        "supportScore": 0,
+        "opposeScore": 0,
+        "net": 0,
+        "counts": {
+          "support": 0,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 1,
+          "block": 0
+        },
+        "hits": [
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "support": [],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [
+          {
+            "ruleId": "rule_1ead8b85e043",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "category": "操作指引",
+            "type": "guidance",
+            "typeLabel": "操作指引（给 HR 的处置建议）",
+            "polarity": "for",
+            "call": "guide",
+            "weight": 0,
+            "rawWeight": 0,
+            "priority": 40,
+            "version": 0,
+            "status": "active",
+            "legal": true,
+            "explanation": "在职状态 等于 「active」（当前 active）",
+            "trace": {
+              "kind": "cmp",
+              "ref": "emp.status",
+              "op": "==",
+              "opLabel": "等于",
+              "actual": "active",
+              "expected": "active",
+              "value": true
+            },
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。",
+            "action": {
+              "kind": "advice",
+              "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+            },
+            "severity": "normal"
+          }
+        ],
+        "actionPlan": [
+          "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+        ],
+        "plan": [
+          {
+            "kind": "guide",
+            "ruleCode": "R-401",
+            "title": "处置指引：晋升决策前必须完成的事实核对",
+            "advice": "决策前请核对：① 近 3 个月绩效数据是否已闭环确认；② 是否有在途处分或投诉；③ 直属主管与 HRBP 是否已联合面谈。"
+          }
+        ],
+        "risks": [],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 93.8,
+          "last3Avg": 97,
+          "trend": "up",
+          "trendDelta": 6.3,
+          "attendanceRate": 100,
+          "consecutiveBelow": 6,
+          "tenureMonths": 35,
+          "departureRisk": 10,
+          "weightedScore": 94.7
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_4",
+        "months": [
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "series": [
+          {
+            "month": "2026-06",
+            "score": 88,
+            "target": 100,
+            "rating": "B",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-07",
+            "score": 91,
+            "target": 100,
+            "rating": "B",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-08",
+            "score": 93,
+            "target": 100,
+            "rating": "B",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-09",
+            "score": 95,
+            "target": 100,
+            "rating": "B+",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-10",
+            "score": 97,
+            "target": 100,
+            "rating": "B+",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-11",
+            "score": 99,
+            "target": 100,
+            "rating": "B+",
+            "attendance": null,
+            "late": 0,
+            "absence": 0,
+            "overtime": 0,
+            "note": ""
+          }
+        ],
+        "latest": 99,
+        "avg": 93.8,
+        "last3Avg": 97,
+        "best3Avg": 97,
+        "stability": 3.7,
+        "belowCount": 6,
+        "consecutiveBelow": 6,
+        "target": 100,
+        "attendanceRate": 100,
+        "lateTotal": 0,
+        "absenceTotal": 0,
+        "trend": "up",
+        "trendDelta": 6.3,
+        "tenureMonths": 35,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 93.8
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 93.8
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 93.8
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 100
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 93.8
+          }
+        ],
+        "weightedScore": 94.7,
+        "departureRisk": 10,
+        "riskParts": [
+          {
+            "label": "连续 6 月低于目标",
+            "points": 20
+          },
+          {
+            "label": "近期上行",
+            "points": -10
+          }
+        ],
+        "tags": [
+          {
+            "tone": "warn",
+            "label": "绩效待改进"
+          },
+          {
+            "tone": "bad",
+            "label": "连续不达标"
+          },
+          {
+            "tone": "good",
+            "label": "上升势头"
+          }
+        ],
+        "promotionStreak": 0,
+        "dataPoints": 6
+      },
+      "ruleVersions": [
+        {
+          "ruleId": "rule_847379e7d60c",
+          "version": 0,
+          "title": "硬约束：纪律处分 / 诚信问题未过观察期"
+        },
+        {
+          "ruleId": "rule_868804374728",
+          "version": 0,
+          "title": "调薪建议：近 3 月绩效高于目标 5 分以上"
+        },
+        {
+          "ruleId": "rule_055a4e0ed961",
+          "version": 0,
+          "title": "调薪阻碍：当前薪资已高于同级中位线 20%"
+        },
+        {
+          "ruleId": "rule_90f21beb7d00",
+          "version": 0,
+          "title": "风险提示：近 3 月绩效显著下滑"
+        },
+        {
+          "ruleId": "rule_1ead8b85e043",
+          "version": 0,
+          "title": "处置指引：晋升决策前必须完成的事实核对"
+        }
+      ],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.330Z",
+      "updatedAt": "2026-12-16T07:28:44.330Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.330Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    },
+    {
+      "id": "dec_dcf236565b28",
+      "code": "DEC-2026-0003",
+      "employeeId": "emp_demo_3",
+      "employeeName": "Nguyen Thi Lan",
+      "employeeNo": "E2003",
+      "department": "海外客服",
+      "role": "海外客服专员",
+      "decisionType": "coaching",
+      "decisionTypeLabel": "辅导计划",
+      "topic": "Nguyen Thi Lan · 辅导计划",
+      "proposal": "Nguyen Thi Lan｜安排一次辅导，明确改进目标",
+      "extraText": "主管反馈：响应速度待确认，暂无绩效数据。",
+      "yearEnd": null,
+      "status": "draft",
+      "engine": {
+        "decisionType": "coaching",
+        "isManagement": true,
+        "managementActions": [
+          {
+            "code": "data.first",
+            "title": "先补齐绩效数据再做判断",
+            "reason": "该员工没有月度 KPI 记录，任何绩效结论都缺少依据。",
+            "action": "安排一次 15 分钟对齐：确认目标、考核口径与数据来源；把近 3 个月绩效补进系统。",
+            "priority": 1,
+            "owner": "HRBP",
+            "timing": "下周内",
+            "titleEn": "Fill in performance data first",
+            "reasonEn": "This employee has no monthly KPI records, so any performance conclusion lacks evidence.",
+            "actionEn": "Book a 15-minute alignment: confirm goals, scoring rules and data sources; add the last 3 months of performance.",
+            "ownerEn": "HRBP",
+            "timingEn": "Next week"
+          }
+        ],
+        "yearEnd": null,
+        "verdict": "建议本周内处理",
+        "verdictKey": "actionUrgent",
+        "dataGaps": [
+          {
+            "code": "kpi.none",
+            "field": "kpi",
+            "severity": "high",
+            "message": "缺少全部月度 KPI 数据：无法判断绩效水平，当前只能依据档案信息。",
+            "howToFix": "在「员工信息库 → 录入 KPI」或导入绩效表（至少近 3 个月）",
+            "messageEn": "No monthly KPI data at all — performance cannot be judged; only the employee record is available.",
+            "howToFixEn": "Add KPI under Employees → Enter KPI, or import a performance sheet (at least 3 months)."
+          },
+          {
+            "code": "hireDate.missing",
+            "field": "emp.hireDate",
+            "severity": "medium",
+            "message": "缺少入职日期：司龄与「任职满 N 个月」类规则无法判断。",
+            "howToFix": "在员工档案补入职日期",
+            "messageEn": "Missing hire date — tenure and \"employed N months\" rules cannot be evaluated.",
+            "howToFixEn": "Add the hire date to the employee record."
+          },
+          {
+            "code": "level.missing",
+            "field": "emp.level",
+            "severity": "low",
+            "message": "缺少职级：晋升类判断缺少目标职级参照。",
+            "howToFix": "在员工档案补职级",
+            "messageEn": "Missing level — promotion decisions lack a target level reference.",
+            "howToFixEn": "Add the level to the employee record."
+          },
+          {
+            "code": "salary.missing",
+            "field": "emp.currentSalary",
+            "severity": "low",
+            "message": "缺少当前薪酬：调薪幅度与分位无法评估。",
+            "howToFix": "在员工档案补月薪与薪酬分位",
+            "messageEn": "Current salary is missing — a pay change cannot be sized or benchmarked.",
+            "howToFixEn": "Add the monthly salary and pay percentile."
+          }
+        ],
+        "level": "high",
+        "confidence": 20,
+        "confidenceBand": "low",
+        "coverageBand": "low",
+        "hardBlock": false,
+        "coverage": 0,
+        "supportScore": 0,
+        "opposeScore": 0,
+        "net": 0,
+        "counts": {
+          "support": 0,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 0,
+          "block": 0
+        },
+        "hits": [],
+        "support": [],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [],
+        "actionPlan": [],
+        "plan": [],
+        "risks": [
+          "已结合访谈/补充说明等非结构化信息，请人工核对原文。"
+        ],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 0,
+          "last3Avg": 0,
+          "trend": "unknown",
+          "trendDelta": 0,
+          "attendanceRate": 100,
+          "consecutiveBelow": 0,
+          "tenureMonths": 0,
+          "departureRisk": 0,
+          "weightedScore": 66
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_3",
+        "months": [],
+        "series": [],
+        "latest": null,
+        "avg": 0,
+        "last3Avg": 0,
+        "best3Avg": 0,
+        "stability": 0,
+        "belowCount": 0,
+        "consecutiveBelow": 0,
+        "target": 100,
+        "attendanceRate": 100,
+        "lateTotal": 0,
+        "absenceTotal": 0,
+        "trend": "unknown",
+        "trendDelta": 0,
+        "tenureMonths": 0,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 60
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 60
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 60
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 100
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 60
+          }
+        ],
+        "weightedScore": 66,
+        "departureRisk": 0,
+        "riskParts": [],
+        "tags": [
+          {
+            "tone": "warn",
+            "label": "绩效待改进"
+          }
+        ],
+        "promotionStreak": 0,
+        "dataPoints": 0
+      },
+      "ruleVersions": [],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.327Z",
+      "updatedAt": "2026-12-16T07:28:44.327Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.327Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    },
+    {
+      "id": "dec_5391c30f0fd2",
+      "code": "DEC-2026-0002",
+      "employeeId": "emp_demo_2",
+      "employeeName": "Rizky Pratama",
+      "employeeNo": "E2002",
+      "department": "海外投放",
+      "role": "Meta 广告投手",
+      "decisionType": "feedback",
+      "decisionTypeLabel": "反馈沟通",
+      "topic": "Rizky Pratama · 反馈沟通",
+      "proposal": "Rizky Pratama｜安排一次反馈沟通",
+      "extraText": "",
+      "yearEnd": null,
+      "status": "draft",
+      "engine": {
+        "decisionType": "feedback",
+        "isManagement": true,
+        "managementActions": [
+          {
+            "code": "data.stale",
+            "title": "绩效数据已过期，先更新再判断",
+            "reason": "最近一次绩效数据停留在 2026-07，已 5 个月未更新。",
+            "action": "先补齐最近 2 个月绩效，再基于最新数据安排沟通；当前结论只代表当时状态。",
+            "priority": 1,
+            "owner": "HRBP",
+            "timing": "本周内",
+            "titleEn": "Performance data is stale — refresh before deciding",
+            "reasonEn": "The latest KPI record is 2026-07, not updated for months.",
+            "actionEn": "Add the last 2 months of performance, then schedule the conversation based on current data; the current conclusion only reflects the old period.",
+            "ownerEn": "HRBP",
+            "timingEn": "This week"
+          },
+          {
+            "code": "perf.streak",
+            "title": "绩效连续不达标：启动一对一辅导",
+            "reason": "已连续 2 个月低于目标（近3月均分 95）。",
+            "action": "与员工做一次 45 分钟绩效面谈：确认卡点（能力/资源/目标），共同写下 2–3 个可量化改进目标与检查节点。",
+            "priority": 1,
+            "owner": "直属主管 + HRBP",
+            "timing": "本周内",
+            "titleEn": "Below target for consecutive months: start 1:1 coaching",
+            "reasonEn": "Below target for 2 months in a row (3-month average 95).",
+            "actionEn": "Hold a 45-minute performance talk: identify blockers (ability/resources/goals), agree on 2–3 measurable targets and checkpoints.",
+            "ownerEn": "Direct manager + HRBP",
+            "timingEn": "This week"
+          }
+        ],
+        "yearEnd": null,
+        "verdict": "建议本周内处理",
+        "verdictKey": "actionUrgent",
+        "dataGaps": [
+          {
+            "code": "kpi.thin",
+            "field": "kpi",
+            "severity": "medium",
+            "message": "KPI 仅 2 个月数据：趋势与稳定性结论可信度有限。",
+            "howToFix": "补充至近 3–6 个月绩效数据",
+            "messageEn": "Only 2 months of KPI data — trend and stability conclusions have limited confidence.",
+            "howToFixEn": "Add data up to the last 3–6 months."
+          },
+          {
+            "code": "kpi.stale",
+            "field": "kpi",
+            "severity": "medium",
+            "message": "最近一次绩效数据为 2026-07，已 5 个月未更新，结论可能过时。",
+            "howToFix": "补齐最近月份的 KPI 后重新评估",
+            "messageEn": "The latest performance data is 2026-07, 5 months old — the conclusion may be outdated.",
+            "howToFixEn": "Add the recent months of KPI and re-evaluate."
+          },
+          {
+            "code": "manager.missing",
+            "field": "emp.manager",
+            "severity": "low",
+            "message": "缺少直属主管：无法确认管理观察与评价来源。",
+            "howToFix": "在员工档案补直属主管",
+            "messageEn": "Missing direct manager — the source of management observations is unclear.",
+            "howToFixEn": "Add the direct manager."
+          }
+        ],
+        "level": "high",
+        "confidence": 20,
+        "confidenceBand": "low",
+        "coverageBand": "low",
+        "hardBlock": false,
+        "coverage": 0,
+        "supportScore": 0,
+        "opposeScore": 0,
+        "net": 0,
+        "counts": {
+          "support": 0,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 0,
+          "block": 0
+        },
+        "hits": [],
+        "support": [],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [],
+        "actionPlan": [],
+        "plan": [],
+        "risks": [],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 93.5,
+          "last3Avg": 95,
+          "trend": "up",
+          "trendDelta": 3,
+          "attendanceRate": 95.5,
+          "consecutiveBelow": 2,
+          "tenureMonths": 16,
+          "departureRisk": 10,
+          "weightedScore": 93.8
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_2",
+        "months": [
+          "2026-06",
+          "2026-07"
+        ],
+        "series": [
+          {
+            "month": "2026-06",
+            "score": 92,
+            "target": 100,
+            "rating": "B",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-07",
+            "score": 95,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          }
+        ],
+        "latest": 95,
+        "avg": 93.5,
+        "last3Avg": 95,
+        "best3Avg": 93.5,
+        "stability": 1.5,
+        "belowCount": 2,
+        "consecutiveBelow": 2,
+        "target": 100,
+        "attendanceRate": 95.5,
+        "lateTotal": 0,
+        "absenceTotal": 2,
+        "trend": "up",
+        "trendDelta": 3,
+        "tenureMonths": 16,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 93.5
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 93.5
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 93.5
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 95.5
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 93.5
+          }
+        ],
+        "weightedScore": 93.8,
+        "departureRisk": 10,
+        "riskParts": [
+          {
+            "label": "连续 2 月低于目标",
+            "points": 20
+          },
+          {
+            "label": "近期上行",
+            "points": -10
+          }
+        ],
+        "tags": [
+          {
+            "tone": "warn",
+            "label": "绩效待改进"
+          }
+        ],
+        "promotionStreak": 0,
+        "dataPoints": 2
+      },
+      "ruleVersions": [],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.326Z",
+      "updatedAt": "2026-12-16T07:28:44.326Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.326Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    },
+    {
+      "id": "dec_44ab61baf2d3",
+      "code": "DEC-2026-0001",
+      "employeeId": "emp_demo_1",
+      "employeeName": "Wong Mei Ling",
+      "employeeNo": "E2001",
+      "department": "海外内容运营",
+      "role": "TikTok 内容运营",
+      "decisionType": "feedback",
+      "decisionTypeLabel": "反馈沟通",
+      "topic": "Wong Mei Ling · 反馈沟通",
+      "proposal": "Wong Mei Ling｜安排一次反馈沟通",
+      "extraText": "",
+      "yearEnd": null,
+      "status": "draft",
+      "engine": {
+        "decisionType": "feedback",
+        "isManagement": true,
+        "managementActions": [
+          {
+            "code": "recognize",
+            "title": "正向反馈：及时认可",
+            "reason": "近 3 月均分 111.7 且趋势上行。",
+            "action": "在团队例会公开肯定具体贡献，并做一次发展对话：询问下一个想挑战的方向。",
+            "priority": 3,
+            "owner": "直属主管",
+            "timing": "本月内",
+            "titleEn": "Positive feedback: recognise promptly",
+            "reasonEn": "3-month average 111.7 with an upward trend.",
+            "actionEn": "Acknowledge the specific contribution in a team meeting, then have a development talk: ask what they want to challenge next.",
+            "ownerEn": "Direct manager",
+            "timingEn": "This month"
+          }
+        ],
+        "yearEnd": null,
+        "verdict": "例行跟进即可",
+        "verdictKey": "actionRoutine",
+        "dataGaps": [],
+        "level": "low",
+        "confidence": 20,
+        "confidenceBand": "low",
+        "coverageBand": "low",
+        "hardBlock": false,
+        "coverage": 0,
+        "supportScore": 0,
+        "opposeScore": 0,
+        "net": 0,
+        "counts": {
+          "support": 0,
+          "oppose": 0,
+          "constraint": 0,
+          "guidance": 0,
+          "block": 0
+        },
+        "hits": [],
+        "support": [],
+        "oppose": [],
+        "constraints": [],
+        "guidance": [],
+        "actionPlan": [],
+        "plan": [],
+        "risks": [],
+        "unresolved": [],
+        "factsEcho": {
+          "avg": 106.2,
+          "last3Avg": 111.7,
+          "trend": "up",
+          "trendDelta": 11,
+          "attendanceRate": 95.5,
+          "consecutiveBelow": 0,
+          "tenureMonths": 45,
+          "departureRisk": 0,
+          "weightedScore": 104.6
+        }
+      },
+      "profileSnapshot": {
+        "employeeId": "emp_demo_1",
+        "months": [
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "series": [
+          {
+            "month": "2026-06",
+            "score": 96,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-07",
+            "score": 101,
+            "target": 100,
+            "rating": "B+",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-08",
+            "score": 105,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-09",
+            "score": 108,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-10",
+            "score": 112,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          },
+          {
+            "month": "2026-11",
+            "score": 115,
+            "target": 100,
+            "rating": "A",
+            "attendance": 95.5,
+            "late": 0,
+            "absence": 1,
+            "overtime": 0,
+            "note": ""
+          }
+        ],
+        "latest": 115,
+        "avg": 106.2,
+        "last3Avg": 111.7,
+        "best3Avg": 111.7,
+        "stability": 6.4,
+        "belowCount": 1,
+        "consecutiveBelow": 0,
+        "target": 100,
+        "attendanceRate": 95.5,
+        "lateTotal": 0,
+        "absenceTotal": 6,
+        "trend": "up",
+        "trendDelta": 11,
+        "tenureMonths": 45,
+        "radar": [
+          {
+            "key": "performance",
+            "label": "业绩产出",
+            "weight": 30,
+            "value": 106.2
+          },
+          {
+            "key": "ability",
+            "label": "专业能力",
+            "weight": 20,
+            "value": 106.2
+          },
+          {
+            "key": "collaboration",
+            "label": "协作沟通",
+            "weight": 20,
+            "value": 106.2
+          },
+          {
+            "key": "attendance",
+            "label": "出勤纪律",
+            "weight": 15,
+            "value": 95.5
+          },
+          {
+            "key": "growth",
+            "label": "成长潜力",
+            "weight": 15,
+            "value": 106.2
+          }
+        ],
+        "weightedScore": 104.6,
+        "departureRisk": 0,
+        "riskParts": [
+          {
+            "label": "缺勤 6 天",
+            "points": 10
+          },
+          {
+            "label": "近期上行",
+            "points": -10
+          }
+        ],
+        "tags": [
+          {
+            "tone": "good",
+            "label": "绩效标杆"
+          },
+          {
+            "tone": "good",
+            "label": "上升势头"
+          },
+          {
+            "tone": "info",
+            "label": "晋升候选"
+          }
+        ],
+        "promotionStreak": 5,
+        "dataPoints": 6
+      },
+      "ruleVersions": [],
+      "llm": {
+        "ok": false,
+        "skipped": true,
+        "error": "本次未调用大模型"
+      },
+      "review": {
+        "reviewerId": "rev_6b6d3a88ff7d",
+        "reviewerName": "Chen Hao",
+        "reviewerRole": "海外业务负责人",
+        "status": "pending",
+        "comments": []
+      },
+      "final": {
+        "action": "",
+        "note": "",
+        "decidedBy": "",
+        "decidedAt": ""
+      },
+      "createdBy": "Linda Zhou（海外 HRBP）",
+      "createdAt": "2026-12-16T07:28:44.324Z",
+      "updatedAt": "2026-12-16T07:28:44.324Z",
+      "timeline": [
+        {
+          "at": "2026-12-16T07:28:44.324Z",
+          "actor": "Linda Zhou（海外 HRBP）",
+          "action": "create",
+          "message": "生成 AI 决策建议（草稿）"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "rev_6b6d3a88ff7d",
+      "name": "Chen Hao",
+      "title": "海外业务负责人",
+      "email": "chenhao@example.com",
+      "phone": "",
+      "roles": [
+        "promotion",
+        "salary",
+        "pip"
+      ],
+      "active": true,
+      "note": "",
+      "createdAt": "2026-12-16T07:28:44.313Z",
+      "updatedAt": "2026-12-16T07:28:44.313Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "aud_mxpt75m9pax6",
+      "at": "2026-12-16T07:28:44.337Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_b88990031872",
+      "summary": "DEC-2026-0006 Ahmad Faiz · 调薪：建议通过（置信度 79%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75m7vljr",
+      "at": "2026-12-16T07:28:44.335Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_9768b7a60ce3",
+      "summary": "DEC-2026-0005 Maria Santos · 调薪：需补充信息再议（置信度 50%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75m2q2sr",
+      "at": "2026-12-16T07:28:44.330Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_3c29c534cdc0",
+      "summary": "DEC-2026-0004 Somchai Wong · 调薪：需补充信息再议（置信度 50%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75lz00ol",
+      "at": "2026-12-16T07:28:44.327Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_dcf236565b28",
+      "summary": "DEC-2026-0003 Nguyen Thi Lan · 辅导计划：建议本周内处理（置信度 20%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75lyo3c5",
+      "at": "2026-12-16T07:28:44.326Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_5391c30f0fd2",
+      "summary": "DEC-2026-0002 Rizky Pratama · 反馈沟通：建议本周内处理（置信度 20%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75lw7eu7",
+      "at": "2026-12-16T07:28:44.324Z",
+      "actor": "Linda Zhou（海外 HRBP）",
+      "action": "decision.create",
+      "targetType": "decision",
+      "targetId": "dec_44ab61baf2d3",
+      "summary": "DEC-2026-0001 Wong Mei Ling · 反馈沟通：例行跟进即可（置信度 20%）",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75llegss",
+      "at": "2026-12-16T07:28:44.313Z",
+      "actor": "system",
+      "action": "reviewer.create",
+      "targetType": "reviewer",
+      "targetId": "rev_6b6d3a88ff7d",
+      "summary": "新增审核人 Chen Hao",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75li0iit",
+      "at": "2026-12-16T07:28:44.310Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_d5a214c799ba",
+      "summary": "新建规则 R-402 处置指引：改进计划必须留痕",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75lgbvmm",
+      "at": "2026-12-16T07:28:44.308Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_1ead8b85e043",
+      "summary": "新建规则 R-401 处置指引：晋升决策前必须完成的事实核对",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75le0ylv",
+      "at": "2026-12-16T07:28:44.306Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_7f441bf277c8",
+      "summary": "新建规则 R-304 评优加成：近 3 月持续上行",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75lcc4rs",
+      "at": "2026-12-16T07:28:44.304Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_1c965253b264",
+      "summary": "新建规则 R-305 评优：近 3 月均值进入历史峰值区间",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75la767f",
+      "at": "2026-12-16T07:28:44.302Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_966735c9d6ce",
+      "summary": "新建规则 R-310 解除依据：连续低于目标月数不足 3 个月",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75l8vphg",
+      "at": "2026-12-16T07:28:44.300Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_17de7c80ec90",
+      "summary": "新建规则 R-302 合规前置：解除劳动合同必须先有培训或调岗记录",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75l55954",
+      "at": "2026-12-16T07:28:44.297Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_4905e7a99264",
+      "summary": "新建规则 R-301 离职风险：高离职风险分",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75l33sdd",
+      "at": "2026-12-16T07:28:44.295Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_2307f85f2a16",
+      "summary": "新建规则 R-203 PIP 阻碍：近期绩效已恢复上行",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75l18v26",
+      "at": "2026-12-16T07:28:44.293Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_3a16684818c0",
+      "summary": "新建规则 R-202 PIP 增强：出勤率低于 90%",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75kz1anm",
+      "at": "2026-12-16T07:28:44.291Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_b4226ca2fc9e",
+      "summary": "新建规则 R-201 PIP 触发：连续 2 个月低于目标",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75kx9fht",
+      "at": "2026-12-16T07:28:44.289Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_055a4e0ed961",
+      "summary": "新建规则 R-102 调薪阻碍：当前薪资已高于同级中位线 20%",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75ktzb3l",
+      "at": "2026-12-16T07:28:44.285Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_868804374728",
+      "summary": "新建规则 R-101 调薪建议：近 3 月绩效高于目标 5 分以上",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75jzyvsr",
+      "at": "2026-12-16T07:28:44.255Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_90f21beb7d00",
+      "summary": "新建规则 R-005 风险提示：近 3 月绩效显著下滑",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75jxti0s",
+      "at": "2026-12-16T07:28:44.253Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_847379e7d60c",
+      "summary": "新建规则 R-004 硬约束：纪律处分 / 诚信问题未过观察期",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75jvusei",
+      "at": "2026-12-16T07:28:44.251Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_4da5fd9a723a",
+      "summary": "新建规则 R-003 晋升阻碍：存在绩效改进计划记录",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75js4j8m",
+      "at": "2026-12-16T07:28:44.248Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_7fb2fc338a61",
+      "summary": "新建规则 R-002 晋升资格：司龄满 12 个月",
+      "detail": null
+    },
+    {
+      "id": "aud_mxpt75jqjw3w",
+      "at": "2026-12-16T07:28:44.246Z",
+      "actor": "system",
+      "action": "rule.create",
+      "targetType": "rule",
+      "targetId": "rule_3d8af253d0ba",
+      "summary": "新建规则 R-001 晋升资格：最近 3 个月绩效稳定达标",
+      "detail": null
+    }
+  ],
+  "seq": {
+    "rule": 17,
+    "decision": 6,
+    "version": 17
+  }
+}
